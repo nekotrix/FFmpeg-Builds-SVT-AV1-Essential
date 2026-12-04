@@ -1,7 +1,7 @@
 #!/bin/bash
 
 SCRIPT_REPO="https://github.com/nekotrix/SVT-AV1-Essential.git"
-SCRIPT_COMMIT="9f7ebdc5ffbe3c135b223dd618d5155b43427703"
+SCRIPT_COMMIT="2a341eb3ac218bfabbf20dc8e5a80ce20370c76c"
 SCRIPT_BRANCH="Essential-v4.3.1"
 
 ffbuild_enabled() {
